@@ -1,0 +1,92 @@
+/* Hacer que ocupe toda la pantalla y sin márgenes */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+div {
+  width: 100%; /* se adapta */
+  max-width: 1000px; /* límite */
+}
+
+/* Fondo y centrado */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #07114d;
+}
+
+/* Caja principal */
+.contenedor {
+    background: rgb(88, 126, 196);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(14, 13, 13, 0.3);
+    width: 280px;
+    text-align: center;
+    animation: aparecer 0.6s ease-in-out;
+}
+
+h2 {
+    color: #0e0d0d;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: left;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Botones */
+.botones {
+    margin-top: 15px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.calcular{
+    background-color: #35b3b8;
+    color: white;
+}
+
+
+.limpiar {
+    background-color: #077b9e;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* Animación suave de aparición */
+@keyframes aparecer {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
